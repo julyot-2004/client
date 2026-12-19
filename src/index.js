@@ -31,7 +31,7 @@ import profileRoutes from './routes/profile.routes.js';
 
 // JITSI AS A SERVICE
 import jaasRoutes from './routes/jaas.routes.js';
-
+import turnRoutes from './routes/turn.routes.js';
 // ==========================================
 // SOCKET.IO
 // ==========================================
@@ -408,7 +408,7 @@ app.use('/api/profile', profileRoutes);
 // ==========================================
 
 app.use('/api/jaas', jaasRoutes);
-
+app.use('/api/turn', turnRoutes);
 // ==========================================
 // API NOT FOUND
 // ==========================================
